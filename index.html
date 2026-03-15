@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Arun Alex | Architecture, Technology & Property</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+font-family:Inter, sans-serif;
+background:#0a0a0f;
+color:white;
+overflow-x:hidden;
+line-height:1.6;
+}
+
+canvas{
+position:fixed;
+top:0;
+left:0;
+z-index:-1;
+}
+
+/* NAV */
+
+nav{
+position:fixed;
+top:0;
+width:100%;
+display:flex;
+justify-content:space-between;
+padding:20px 8%;
+background:rgba(10,10,15,0.7);
+backdrop-filter:blur(10px);
+z-index:10;
+}
+
+nav h1{
+font-family:Orbitron;
+letter-spacing:2px;
+font-size:18px;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+margin-left:25px;
+opacity:.7;
+font-size:14px;
+}
+
+nav a:hover{
+opacity:1;
+}
+
+/* HERO */
+
+.hero{
+height:100vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:0 20px;
+}
+
+.hero h2{
+font-size:60px;
+font-family:Orbitron;
+background:linear-gradient(90deg,#00e5ff,#7b61ff);
+-webkit-background-clip:text;
+-webkit-text-fill-color:transparent;
+}
+
+.hero p{
+margin-top:20px;
+opacity:.8;
+max-width:700px;
+font-size:18px;
+}
+
+.hero-buttons{
+margin-top:35px;
+}
+
+button{
+margin:5px;
+padding:12px 28px;
+border:none;
+border-radius:30px;
+background:linear-gradient(90deg,#00e5ff,#7b61ff);
+color:white;
+cursor:pointer;
+font-weight:500;
+}
+
+/* SECTIONS */
+
+section{
+padding:120px 8%;
+}
+
+.section-title{
+font-family:Orbitron;
+font-size:30px;
+margin-bottom:40px;
+}
+
+/* ABOUT */
+
+.about{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:50px;
+}
+
+.about p{
+opacity:.85;
+}
+
+/* PROJECTS */
+
+.projects{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+gap:25px;
+}
+
+.card{
+padding:30px;
+border-radius:16px;
+background:rgba(255,255,255,0.05);
+backdrop-filter:blur(10px);
+transition:.3s;
+}
+
+.card:hover{
+transform:translateY(-10px);
+background:rgba(255,255,255,0.1);
+}
+
+.card h4{
+margin-bottom:10px;
+}
+
+/* SKILLS */
+
+.skills{
+display:flex;
+flex-wrap:wrap;
+gap:12px;
+}
+
+.skill{
+padding:8px 16px;
+border-radius:20px;
+background:rgba(255,255,255,0.08);
+font-size:14px;
+}
+
+/* CONTACT */
+
+.contact{
+text-align:center;
+max-width:600px;
+margin:auto;
+}
+
+.contact p{
+opacity:.8;
+margin-top:10px;
+}
+
+/* FOOTER */
+
+footer{
+text-align:center;
+padding:40px;
+opacity:.4;
+font-size:14px;
+}
+
+@media(max-width:900px){
+
+.about{
+grid-template-columns:1fr;
+}
+
+.hero h2{
+font-size:40px;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<canvas id="bg"></canvas>
+
+<nav>
+
+<h1>ARUN</h1>
+
+<div>
+<a href="#about">About</a>
+<a href="#projects">Work</a>
+<a href="#skills">Skills</a>
+<a href="#contact">Contact</a>
+</div>
+
+</nav>
+
+<!-- HERO -->
+
+<div class="hero">
+
+<h2>ARUN ALEX</h2>
+
+<p>
+
+Architectural designer, property developer and technology entrepreneur.  
+Working at the intersection of sustainable architecture, digital tools and real estate development.
+
+Founder of Value Passive House and TAP – Technology Around People.
+
+</p>
+
+<div class="hero-buttons">
+<button onclick="scrollToSection('projects')">View Projects</button>
+<button onclick="scrollToSection('contact')">Contact</button>
+</div>
+
+</div>
+
+<!-- ABOUT -->
+
+<section id="about">
+
+<h3 class="section-title">About</h3>
+
+<div class="about">
+
+<div>
+
+<p>
+
+Arun Alex works across architecture, technology and property development.  
+His focus is on creating sustainable buildings and efficient design workflows by combining architectural expertise with modern digital tools.
+
+He has a strong interest in Passive House design, timber frame construction and human-centred spaces that improve wellbeing and long-term energy performance.
+
+</p>
+
+</div>
+
+<div>
+
+<p>
+
+Alongside architectural work, Arun builds digital systems that help architects, developers and businesses operate more efficiently.
+
+Through his companies and collaborations he works with international teams across Europe, Asia and the Middle East on design, visualisation and digital transformation projects.
+
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- PROJECTS -->
+
+<section id="projects">
+
+<h3 class="section-title">Selected Work</h3>
+
+<div class="projects">
+
+<div class="card">
+
+<h4>Value Passive House</h4>
+
+<p>
+
+Architecture and design consultancy focused on sustainable buildings, passive house principles and modern construction systems.
+
+</p>
+
+</div>
+
+<div class="card">
+
+<h4>TAP – Technology Around People</h4>
+
+<p>
+
+Digital agency focused on AI integration, software systems, automation and digital platforms for modern businesses.
+
+</p>
+
+</div>
+
+<div class="card">
+
+<h4>Property Development</h4>
+
+<p>
+
+Residential development projects including new build homes, conversions and sustainable housing concepts.
+
+</p>
+
+</div>
+
+<div class="card">
+
+<h4>Architectural Visualisation</h4>
+
+<p>
+
+High quality 3D modelling, renderings and concept visualisation used by architects, developers and design studios.
+
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- SKILLS -->
+
+<section id="skills">
+
+<h3 class="section-title">Skills & Expertise</h3>
+
+<div class="skills">
+
+<div class="skill">Passive House Design</div>
+<div class="skill">Architecture</div>
+<div class="skill">Timber Frame Construction</div>
+<div class="skill">Property Development</div>
+<div class="skill">Sustainable Building</div>
+<div class="skill">3D Visualisation</div>
+<div class="skill">Design Systems</div>
+<div class="skill">AI Integration</div>
+<div class="skill">Digital Transformation</div>
+<div class="skill">Entrepreneurship</div>
+
+</div>
+
+</section>
+
+<!-- CONTACT -->
+
+<section id="contact">
+
+<div class="contact">
+
+<h3 class="section-title">Contact</h3>
+
+<p>Email: info@valuepassivehouse.co.uk</p>
+
+<p>Location: Somerset, United Kingdom</p>
+
+<p>
+
+Available for collaboration on architecture, property development, technology and design projects.
+
+</p>
+
+</div>
+
+</section>
+
+<footer>
+
+© <span id="year"></span> Arun Alex
+
+</footer>
+
+<script>
+
+/* smooth scroll */
+
+function scrollToSection(id){
+document.getElementById(id).scrollIntoView({
+behavior:'smooth'
+});
+}
+
+/* dynamic year */
+
+document.getElementById("year").textContent = new Date().getFullYear();
+
+/* futuristic particle background */
+
+const canvas = document.getElementById("bg");
+const ctx = canvas.getContext("2d");
+
+canvas.width = window.innerWidth;
+canvas.height = window.innerHeight;
+
+let particles = [];
+
+for(let i=0;i<120;i++){
+
+particles.push({
+x:Math.random()*canvas.width,
+y:Math.random()*canvas.height,
+vx:(Math.random()-.5)*0.6,
+vy:(Math.random()-.5)*0.6,
+r:Math.random()*2
+});
+
+}
+
+function animate(){
+
+ctx.clearRect(0,0,canvas.width,canvas.height);
+
+particles.forEach(p=>{
+
+p.x+=p.vx;
+p.y+=p.vy;
+
+if(p.x<0||p.x>canvas.width) p.vx*=-1;
+if(p.y<0||p.y>canvas.height) p.vy*=-1;
+
+ctx.beginPath();
+ctx.arc(p.x,p.y,p.r,0,Math.PI*2);
+ctx.fillStyle="#00e5ff";
+ctx.fill();
+
+});
+
+requestAnimationFrame(animate);
+
+}
+
+animate();
+
+window.addEventListener("resize",()=>{
+canvas.width = window.innerWidth;
+canvas.height = window.innerHeight;
+});
+
+</script>
+
+</body>
+</html>
